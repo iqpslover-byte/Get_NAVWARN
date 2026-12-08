@@ -1,47 +1,47 @@
 {
-  "checked_at": "2026-12-08T01:31:22Z",
+  "checked_at": "2026-12-08T17:51:19Z",
   "note": "last_ok=最後に取得できた時刻。ファイルのコミットが無くても取得は成功している場合がある（内容が変わらなければ差分が出ないため）。",
   "sources": {
     "DailyMemARC.txt": {
       "ok": true,
-      "last_ok": "2026-12-08T01:31:22Z",
+      "last_ok": "2026-12-08T17:51:19Z",
       "via": "apology_objects",
-      "bytes": 11442,
+      "bytes": 11231,
       "last_fail": "2026-12-04T20:31:56Z"
     },
     "DailyMemIV.txt": {
       "ok": true,
-      "last_ok": "2026-12-08T01:31:22Z",
+      "last_ok": "2026-12-08T17:51:19Z",
       "via": "apology_objects",
-      "bytes": 30469,
+      "bytes": 30388,
       "last_fail": "2026-12-04T20:31:56Z"
     },
     "DailyMemLAN.txt": {
       "ok": true,
-      "last_ok": "2026-12-08T01:31:22Z",
+      "last_ok": "2026-12-08T17:51:19Z",
       "via": "apology_objects",
-      "bytes": 39095,
+      "bytes": 38842,
       "last_fail": "2026-12-04T20:31:56Z"
     },
     "DailyMemPAC.txt": {
       "ok": true,
-      "last_ok": "2026-12-08T01:31:22Z",
+      "last_ok": "2026-12-08T17:51:19Z",
       "via": "apology_objects",
-      "bytes": 44134,
+      "bytes": 43344,
       "last_fail": "2026-12-04T20:31:56Z"
     },
     "DailyMemXII.txt": {
       "ok": true,
-      "last_ok": "2026-12-08T01:31:22Z",
+      "last_ok": "2026-12-08T17:51:19Z",
       "via": "apology_objects",
-      "bytes": 10653,
+      "bytes": 10279,
       "last_fail": "2026-12-04T20:31:56Z"
     },
     "MaritimeNZ.html": {
       "ok": true,
-      "last_ok": "2026-12-08T01:31:22Z",
+      "last_ok": "2026-12-08T17:51:19Z",
       "via": "https://r.jina.ai/https://www.maritimenz.govt.nz/navigational-warnings/",
-      "bytes": 3775,
+      "bytes": 3993,
       "last_fail": "2026-11-26T21:06:00Z"
     }
   }
