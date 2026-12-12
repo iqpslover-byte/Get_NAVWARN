@@ -43,12 +43,6 @@
       "via": "https://r.jina.ai/https://www.maritimenz.govt.nz/navigational-warnings/",
       "bytes": 5471,
       "last_fail": "2026-11-26T21:06:00Z"
-    },
-    "USCG_SpaceOps.geojson": {
-      "ok": true,
-      "last_ok": "2026-12-12T10:48:17Z",
-      "via": "direct",
-      "bytes": 17794
     }
   }
 }
